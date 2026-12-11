@@ -482,7 +482,7 @@ const analyzeSyllabus = async (subjectId) => {
     setAnalyzingSubjectId(subjectId);
 
     const response = await fetch(
-      "http://localhost:5000/api/analyze-syllabus",
+      "fetch(`${import.meta.env.VITE_API_URL}/api/analyze-syllabus`, {",
       {
         method: "POST",
         headers: {
@@ -882,7 +882,7 @@ setApprovedRoadmaps((prev) => {
   return updated;
 });
     const response = await fetch(
-      "http://localhost:5000/api/generate-skill-roadmap",
+      "`${import.meta.env.VITE_API_URL}/api/generate-skill-roadmap`",
       {
         method: "POST",
         headers: {
